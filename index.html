@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Exercise</title>
+
+<style>
+body{
+    font-family: Arial;
+    padding: 50px;
+}
+
+/* 區塊 */
+.box{
+    width: 150px;
+    padding: 20px;
+    border: 1px solid gray;
+    text-align: center;
+}
+
+/* 文字 */
+#text{
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+    <div id="text">Hello</div>
+
+    <button 
+        onmouseover="changeColor()" 
+        onclick="changeText()">
+        Button
+    </button>
+
+</div>
+
+<script>
+function changeColor(){
+    document.getElementById("text").style.color = "pink";
+}
+
+function changeText(){
+    document.getElementById("text").innerHTML = "Mouse Click";
+}
+</script>
+
+</body>
+</html>
